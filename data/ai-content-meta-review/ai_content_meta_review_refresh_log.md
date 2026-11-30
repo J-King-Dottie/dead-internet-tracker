@@ -819,3 +819,24 @@ For the actual sweep standard and what context to store per estimate, use:
   - AI-Assisted Writing Across Medical Journals (2024)
   - AI-Assisted Writing Across Medical Journals (2025)
   - Revid / TikTok tracked-index sample (2026)
+
+
+## 2026-11-30 - Automated Weekly Recent-Source Sweep
+
+- scope: recent priority plus `2026` missed-source search; older publication dates allowed when discovered
+- query iterations reported: 10
+- lanes searched:
+  - academic/preprint
+  - industry/platform
+  - institutional/report
+  - media/analyst
+  - social-platform-specific
+  - music/audio
+  - video
+  - reviews
+  - news/publishing
+  - medical/scientific writing
+- added:
+  - Originality / Threads posts (2025)
+  - Originality / Threads posts (2026)
+  - Tidal / new music uploads (2026)

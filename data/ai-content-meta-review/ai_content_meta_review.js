@@ -1,6 +1,6 @@
 window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
     "question": "How much of the content on the internet is AI generated?",
-    "lastRefreshed": "2026-11-23",
+    "lastRefreshed": "2026-11-30",
     "rows": [
         {
             "series": "AI-Assisted Writing Across Medical Journals",
@@ -1243,6 +1243,14 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "publication_date": "2025-12-11"
         },
         {
+            "series": "Originality / Threads posts",
+            "year": 2025,
+            "value": "62.5%",
+            "source": "https://originality.ai/blog/social-media-tracker-september",
+            "notes": "Claim: Originality.ai reports that likely AI content averaged 62.5% of sampled Threads posts in 2025. Method: The tracker analyzes random English-language Threads post samples and flags posts as likely AI when they appear more likely than not to be at least 15% AI-generated. Caveat: This is a detector-based estimate from sampled written posts on one platform and not a measure of all Threads content or all modalities.",
+            "publication_date": "2026-10-25"
+        },
+        {
             "series": "Originality / Trustpilot Temu reviews",
             "year": 2025,
             "publication_date": "2026-01-09",
@@ -1555,6 +1563,14 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "publication_date": "2026-10-01"
         },
         {
+            "series": "Originality / Threads posts",
+            "year": 2026,
+            "value": "62.1%",
+            "source": "https://originality.ai/blog/social-media-tracker-september",
+            "notes": "Claim: Originality.ai reports that likely AI content averaged 62.1% of sampled Threads posts in 2026 through September. Method: The tracker analyzes random English-language Threads post samples and flags posts as likely AI when they appear more likely than not to be at least 15% AI-generated. Caveat: This is year-to-date through September and covers sampled written posts rather than all Threads content.",
+            "publication_date": "2026-10-25"
+        },
+        {
             "series": "Pangram / Amazon front-page product reviews",
             "year": 2026,
             "value": "3.0%",
@@ -1633,6 +1649,14 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "source": "https://arxiv.org/abs/2610.36631",
             "notes": "It estimated that 23.6% of crawlable webpages in an August 2026 snapshot contained AI-generated or AI-edited text. The study sampled 5.1 million pages from 2019 to 2026 and combined multiple detectors in a Bayesian measurement-error model with poststratification. It covers crawlable pages rather than the whole internet and counts both fully generated and AI-edited text.",
             "publication_date": "2026-10-27"
+        },
+        {
+            "series": "Tidal / new music uploads",
+            "year": 2026,
+            "value": "43%",
+            "source": "https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/",
+            "notes": "Claim: Tidal said wholly AI-generated tracks were 43% of tracks delivered to the service over the prior 90 days in November 2026. Method: The figure was reported by Tidal using platform detection for wholly AI-generated music as part of its ban announcement. Caveat: The estimate comes through secondary reporting and covers recent incoming uploads, not listening share or the full catalog.",
+            "publication_date": "2026-11-24"
         },
         {
             "series": "Totally Human Media / Steam game library with GenAI disclosures",

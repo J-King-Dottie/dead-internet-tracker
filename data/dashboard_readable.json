@@ -2,7 +2,7 @@
   "title": "Dead Internet Tracker machine-readable chart data",
   "canonicalUrl": "https://dead-internet.onrender.com/",
   "description": "Normalized chart data for AI and search crawlers. This file contains the data actually plotted on the public page, plus source snapshot links and short method/caveat fields.",
-  "generatedAt": "2026-11-23",
+  "generatedAt": "2026-11-30",
   "charts": [
     {
       "chartKey": "ai-content-meta-review",
@@ -10,7 +10,7 @@
       "description": "Published estimates of AI-generated or materially AI-assisted content, shown as a scatter plot with an annual average line.",
       "source": "Curated AI research of published sources.",
       "sourceSnapshot": "data/ai-content-meta-review/ai_content_meta_review.json",
-      "lastRefreshed": "2026-11-23",
+      "lastRefreshed": "2026-11-30",
       "method": "AI-assisted research follows a fixed prompt with include and exclude rules, then stores a verified summary of each accepted estimate. Dots are published estimates; the line is the annual average of included estimates.",
       "caveats": "The dots come from different studies, platforms, and methods, so they are not directly comparable. The average line is only a rough trend signal, not a true whole-internet rate.",
       "unit": "percent",
@@ -1424,6 +1424,15 @@
             },
             {
               "year": 2025,
+              "value": 62.5,
+              "rawValue": "62.5%",
+              "series": "Originality / Threads posts",
+              "source": "https://originality.ai/blog/social-media-tracker-september",
+              "notes": "Claim: Originality.ai reports that likely AI content averaged 62.5% of sampled Threads posts in 2025. Method: The tracker analyzes random English-language Threads post samples and flags posts as likely AI when they appear more likely than not to be at least 15% AI-generated. Caveat: This is a detector-based estimate from sampled written posts on one platform and not a measure of all Threads content or all modalities.",
+              "publicationDate": "2026-10-25"
+            },
+            {
+              "year": 2025,
               "value": 10.9,
               "rawValue": "10.90%",
               "series": "Originality / Trustpilot Temu reviews",
@@ -1775,6 +1784,15 @@
             },
             {
               "year": 2026,
+              "value": 62.1,
+              "rawValue": "62.1%",
+              "series": "Originality / Threads posts",
+              "source": "https://originality.ai/blog/social-media-tracker-september",
+              "notes": "Claim: Originality.ai reports that likely AI content averaged 62.1% of sampled Threads posts in 2026 through September. Method: The tracker analyzes random English-language Threads post samples and flags posts as likely AI when they appear more likely than not to be at least 15% AI-generated. Caveat: This is year-to-date through September and covers sampled written posts rather than all Threads content.",
+              "publicationDate": "2026-10-25"
+            },
+            {
+              "year": 2026,
               "value": 3.0,
               "rawValue": "3.0%",
               "series": "Pangram / Amazon front-page product reviews",
@@ -1865,6 +1883,15 @@
             },
             {
               "year": 2026,
+              "value": 43.0,
+              "rawValue": "43%",
+              "series": "Tidal / new music uploads",
+              "source": "https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/",
+              "notes": "Claim: Tidal said wholly AI-generated tracks were 43% of tracks delivered to the service over the prior 90 days in November 2026. Method: The figure was reported by Tidal using platform detection for wholly AI-generated music as part of its ban announcement. Caveat: The estimate comes through secondary reporting and covers recent incoming uploads, not listening share or the full catalog.",
+              "publicationDate": "2026-11-24"
+            },
+            {
+              "year": 2026,
               "value": 7.0,
               "rawValue": "7%",
               "series": "Totally Human Media / Steam game library with GenAI disclosures",
@@ -1913,13 +1940,13 @@
             },
             {
               "year": 2025,
-              "value": 29.3891,
-              "estimateCount": 53
+              "value": 30.0022,
+              "estimateCount": 54
             },
             {
               "year": 2026,
-              "value": 36.7186,
-              "estimateCount": 36
+              "value": 37.5518,
+              "estimateCount": 38
             }
           ]
         }
@@ -1929,11 +1956,11 @@
       "refresh": {
         "status": "current",
         "latestObservedMonth": null,
-        "nextAttemptAt": "2026-11-30T09:30:00Z",
+        "nextAttemptAt": "2026-12-07T09:30:00Z",
         "attemptKind": "scheduled",
         "consecutiveFailures": 0,
-        "lastAttemptAt": "2026-11-23T21:35:59Z",
-        "lastSuccessfulFetchAt": "2026-11-23T21:35:59Z"
+        "lastAttemptAt": "2026-11-30T22:48:31Z",
+        "lastSuccessfulFetchAt": "2026-11-30T22:48:31Z"
       }
     },
     {
