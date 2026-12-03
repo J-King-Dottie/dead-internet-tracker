@@ -3,7 +3,7 @@
   "title": "Stack Overflow activity",
   "description": "This tracks monthly new questions on Stack Overflow. It matters because it shows whether people are still asking other people for help in public.",
   "source": "Stack Exchange API monthly question counts for Stack Overflow",
-  "lastRefreshed": "2026-11-02",
+  "lastRefreshed": "2026-12-03",
   "method": "Monthly question counts are pulled from the official Stack Exchange API using each month's creation-date window. The chart shows observed monthly counts only.",
   "caveats": "This is a public web proxy, not a measure of all problem-solving. This monthly feed currently covers questions asked, not answered-question counts.",
   "xValues": [
@@ -88,7 +88,8 @@
     "2026-07",
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
   ],
   "axisValueFormat": "integer",
   "tooltipValueFormat": "integer",
@@ -97,176 +98,177 @@
       "name": "Questions asked",
       "color": "#7af59d",
       "values": [
-        146583,
-        145010,
-        155866,
-        182820,
-        186375,
-        171823,
-        165978,
-        148251,
-        141728,
-        141749,
-        134890,
-        133855,
-        139816,
-        131618,
-        148696,
-        135815,
-        133731,
-        128914,
-        123920,
-        122028,
-        119729,
+        146581,
+        145009,
+        155863,
+        182818,
+        186374,
+        171821,
+        165970,
+        148248,
+        141725,
+        141743,
+        134889,
+        133853,
+        139810,
+        131615,
+        148694,
+        135812,
+        133729,
+        128912,
+        123919,
+        122024,
+        119728,
         118763,
-        119017,
-        112072,
-        119166,
-        113638,
-        123260,
-        113932,
-        115910,
+        119016,
+        112069,
+        119164,
+        113636,
+        123257,
+        113929,
+        115907,
         111157,
-        110576,
-        112525,
-        103417,
-        105743,
-        109120,
-        96161,
-        96622,
+        110574,
+        112517,
+        103412,
+        105741,
+        109119,
+        96160,
+        96619,
         85569,
         87123,
         68351,
         66340,
-        63491,
-        62557,
-        59938,
-        52684,
-        52334,
-        50273,
-        42283,
+        63488,
+        62554,
+        59937,
+        52683,
+        52331,
+        50271,
+        42280,
         47570,
-        45922,
-        44707,
-        42361,
-        40021,
-        31930,
-        31435,
-        27779,
-        24730,
+        45920,
+        44704,
+        42358,
+        40019,
+        31927,
+        31433,
+        27775,
+        24725,
         23161,
-        20806,
+        20805,
         17913,
-        18182,
-        15498,
-        15075,
-        11385,
-        9645,
+        18181,
+        15494,
+        15074,
+        11384,
+        9643,
         7748,
         6621,
         5020,
-        5072,
-        5262,
-        5345,
-        4162,
-        3608,
-        3042,
-        2987,
-        2322,
-        1986,
-        1700,
-        1175,
-        1019,
-        965,
-        1027
+        5069,
+        5259,
+        5276,
+        4105,
+        3581,
+        3025,
+        2959,
+        2311,
+        1980,
+        1688,
+        1173,
+        1007,
+        938,
+        832,
+        838
       ]
     }
   ],
-  "latestObservedMonth": "2026-10",
+  "latestObservedMonth": "2026-11",
   "monthly": [
     {
       "month": "2020-01",
-      "questions": 146583
+      "questions": 146581
     },
     {
       "month": "2020-02",
-      "questions": 145010
+      "questions": 145009
     },
     {
       "month": "2020-03",
-      "questions": 155866
+      "questions": 155863
     },
     {
       "month": "2020-04",
-      "questions": 182820
+      "questions": 182818
     },
     {
       "month": "2020-05",
-      "questions": 186375
+      "questions": 186374
     },
     {
       "month": "2020-06",
-      "questions": 171823
+      "questions": 171821
     },
     {
       "month": "2020-07",
-      "questions": 165978
+      "questions": 165970
     },
     {
       "month": "2020-08",
-      "questions": 148251
+      "questions": 148248
     },
     {
       "month": "2020-09",
-      "questions": 141728
+      "questions": 141725
     },
     {
       "month": "2020-10",
-      "questions": 141749
+      "questions": 141743
     },
     {
       "month": "2020-11",
-      "questions": 134890
+      "questions": 134889
     },
     {
       "month": "2020-12",
-      "questions": 133855
+      "questions": 133853
     },
     {
       "month": "2021-01",
-      "questions": 139816
+      "questions": 139810
     },
     {
       "month": "2021-02",
-      "questions": 131618
+      "questions": 131615
     },
     {
       "month": "2021-03",
-      "questions": 148696
+      "questions": 148694
     },
     {
       "month": "2021-04",
-      "questions": 135815
+      "questions": 135812
     },
     {
       "month": "2021-05",
-      "questions": 133731
+      "questions": 133729
     },
     {
       "month": "2021-06",
-      "questions": 128914
+      "questions": 128912
     },
     {
       "month": "2021-07",
-      "questions": 123920
+      "questions": 123919
     },
     {
       "month": "2021-08",
-      "questions": 122028
+      "questions": 122024
     },
     {
       "month": "2021-09",
-      "questions": 119729
+      "questions": 119728
     },
     {
       "month": "2021-10",
@@ -274,31 +276,31 @@
     },
     {
       "month": "2021-11",
-      "questions": 119017
+      "questions": 119016
     },
     {
       "month": "2021-12",
-      "questions": 112072
+      "questions": 112069
     },
     {
       "month": "2022-01",
-      "questions": 119166
+      "questions": 119164
     },
     {
       "month": "2022-02",
-      "questions": 113638
+      "questions": 113636
     },
     {
       "month": "2022-03",
-      "questions": 123260
+      "questions": 123257
     },
     {
       "month": "2022-04",
-      "questions": 113932
+      "questions": 113929
     },
     {
       "month": "2022-05",
-      "questions": 115910
+      "questions": 115907
     },
     {
       "month": "2022-06",
@@ -306,31 +308,31 @@
     },
     {
       "month": "2022-07",
-      "questions": 110576
+      "questions": 110574
     },
     {
       "month": "2022-08",
-      "questions": 112525
+      "questions": 112517
     },
     {
       "month": "2022-09",
-      "questions": 103417
+      "questions": 103412
     },
     {
       "month": "2022-10",
-      "questions": 105743
+      "questions": 105741
     },
     {
       "month": "2022-11",
-      "questions": 109120
+      "questions": 109119
     },
     {
       "month": "2022-12",
-      "questions": 96161
+      "questions": 96160
     },
     {
       "month": "2023-01",
-      "questions": 96622
+      "questions": 96619
     },
     {
       "month": "2023-02",
@@ -350,31 +352,31 @@
     },
     {
       "month": "2023-06",
-      "questions": 63491
+      "questions": 63488
     },
     {
       "month": "2023-07",
-      "questions": 62557
+      "questions": 62554
     },
     {
       "month": "2023-08",
-      "questions": 59938
+      "questions": 59937
     },
     {
       "month": "2023-09",
-      "questions": 52684
+      "questions": 52683
     },
     {
       "month": "2023-10",
-      "questions": 52334
+      "questions": 52331
     },
     {
       "month": "2023-11",
-      "questions": 50273
+      "questions": 50271
     },
     {
       "month": "2023-12",
-      "questions": 42283
+      "questions": 42280
     },
     {
       "month": "2024-01",
@@ -382,35 +384,35 @@
     },
     {
       "month": "2024-02",
-      "questions": 45922
+      "questions": 45920
     },
     {
       "month": "2024-03",
-      "questions": 44707
+      "questions": 44704
     },
     {
       "month": "2024-04",
-      "questions": 42361
+      "questions": 42358
     },
     {
       "month": "2024-05",
-      "questions": 40021
+      "questions": 40019
     },
     {
       "month": "2024-06",
-      "questions": 31930
+      "questions": 31927
     },
     {
       "month": "2024-07",
-      "questions": 31435
+      "questions": 31433
     },
     {
       "month": "2024-08",
-      "questions": 27779
+      "questions": 27775
     },
     {
       "month": "2024-09",
-      "questions": 24730
+      "questions": 24725
     },
     {
       "month": "2024-10",
@@ -418,7 +420,7 @@
     },
     {
       "month": "2024-11",
-      "questions": 20806
+      "questions": 20805
     },
     {
       "month": "2024-12",
@@ -426,23 +428,23 @@
     },
     {
       "month": "2025-01",
-      "questions": 18182
+      "questions": 18181
     },
     {
       "month": "2025-02",
-      "questions": 15498
+      "questions": 15494
     },
     {
       "month": "2025-03",
-      "questions": 15075
+      "questions": 15074
     },
     {
       "month": "2025-04",
-      "questions": 11385
+      "questions": 11384
     },
     {
       "month": "2025-05",
-      "questions": 9645
+      "questions": 9643
     },
     {
       "month": "2025-06",
@@ -458,59 +460,63 @@
     },
     {
       "month": "2025-09",
-      "questions": 5072
+      "questions": 5069
     },
     {
       "month": "2025-10",
-      "questions": 5262
+      "questions": 5259
     },
     {
       "month": "2025-11",
-      "questions": 5345
+      "questions": 5276
     },
     {
       "month": "2025-12",
-      "questions": 4162
+      "questions": 4105
     },
     {
       "month": "2026-01",
-      "questions": 3608
+      "questions": 3581
     },
     {
       "month": "2026-02",
-      "questions": 3042
+      "questions": 3025
     },
     {
       "month": "2026-03",
-      "questions": 2987
+      "questions": 2959
     },
     {
       "month": "2026-04",
-      "questions": 2322
+      "questions": 2311
     },
     {
       "month": "2026-05",
-      "questions": 1986
+      "questions": 1980
     },
     {
       "month": "2026-06",
-      "questions": 1700
+      "questions": 1688
     },
     {
       "month": "2026-07",
-      "questions": 1175
+      "questions": 1173
     },
     {
       "month": "2026-08",
-      "questions": 1019
+      "questions": 1007
     },
     {
       "month": "2026-09",
-      "questions": 965
+      "questions": 938
     },
     {
       "month": "2026-10",
-      "questions": 1027
+      "questions": 832
+    },
+    {
+      "month": "2026-11",
+      "questions": 838
     }
   ]
 }

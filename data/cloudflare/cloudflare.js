@@ -3,7 +3,7 @@ window.__CLOUDFLARE_SNAPSHOT__ = {
   "title": "Estimated AI bot share of total traffic",
   "description": "This estimates how much of total web traffic is AI bots. It matters because it gets closer to the machine share of web traversal than general bot traffic does.",
   "source": "Cloudflare Radar bot share and bot category time series",
-  "lastRefreshed": "2026-11-02",
+  "lastRefreshed": "2026-12-03",
   "method": "We estimate AI bot share by combining Cloudflare's bot share of total traffic with its AI bot categories. The chart shows observed monthly values only.",
   "caveats": "Crawlers learn from the internet. Search bots use it. Cloudflare sees a large but incomplete slice of the web, with weaker coverage in places like China. This tracks AI bot traffic, not all AI activity. AI search only appears separately from June 2025, so the measure gets better over time.",
   "xValues": [
@@ -88,7 +88,8 @@ window.__CLOUDFLARE_SNAPSHOT__ = {
     "2026-07",
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
   ],
   "axisValueFormat": "percent1",
   "tooltipValueFormat": "percent2",
@@ -178,11 +179,12 @@ window.__CLOUDFLARE_SNAPSHOT__ = {
         8.64,
         11.39,
         10.77,
-        10.54
+        10.54,
+        6.01
       ]
     }
   ],
-  "latestObservedMonth": "2026-10",
+  "latestObservedMonth": "2026-11",
   "monthly": [
     {
       "month": "2024-09",
@@ -417,6 +419,15 @@ window.__CLOUDFLARE_SNAPSHOT__ = {
       "ai_search_share_of_bot_traffic": 8.097321214285715,
       "ai_search_share_total_traffic": 3.180109903009369,
       "ai_bot_share_total_traffic": 10.542618463465365
+    },
+    {
+      "month": "2026-11",
+      "bot_share_total_traffic": 38.98564771428572,
+      "ai_crawler_share_of_bot_traffic": 15.428394035714286,
+      "ai_crawler_share_total_traffic": 6.014859346735441,
+      "ai_search_share_of_bot_traffic": null,
+      "ai_search_share_total_traffic": null,
+      "ai_bot_share_total_traffic": 6.014859346735441
     }
   ]
 };
