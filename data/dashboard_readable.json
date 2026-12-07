@@ -2,7 +2,7 @@
   "title": "Dead Internet Tracker machine-readable chart data",
   "canonicalUrl": "https://dead-internet.onrender.com/",
   "description": "Normalized chart data for AI and search crawlers. This file contains the data actually plotted on the public page, plus source snapshot links and short method/caveat fields.",
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-07",
   "charts": [
     {
       "chartKey": "ai-content-meta-review",
@@ -10,7 +10,7 @@
       "description": "Published estimates of AI-generated or materially AI-assisted content, shown as a scatter plot with an annual average line.",
       "source": "Curated AI research of published sources.",
       "sourceSnapshot": "data/ai-content-meta-review/ai_content_meta_review.json",
-      "lastRefreshed": "2026-11-30",
+      "lastRefreshed": "2026-12-07",
       "method": "AI-assisted research follows a fixed prompt with include and exclude rules, then stores a verified summary of each accepted estimate. Dots are published estimates; the line is the annual average of included estimates.",
       "caveats": "The dots come from different studies, platforms, and methods, so they are not directly comparable. The average line is only a rough trend signal, not a true whole-internet rate.",
       "unit": "percent",
@@ -1127,12 +1127,30 @@
             },
             {
               "year": 2025,
+              "value": 25.0,
+              "rawValue": "25%",
+              "series": "Artificial Intelligence-Generated Content in Manuscripts Submitted to Annals of Neurology",
+              "source": "https://pubmed.ncbi.nlm.nih.gov/43069559/",
+              "notes": "The study found that 25% of Annals of Neurology manuscripts submitted after ChatGPT’s release in 2025 used AI in writing. It screened 300 post-ChatGPT submissions from June 23 to October 31, 2025 with multiple AI detectors and treated 2022 submissions as a pre-ChatGPT control. It is a detector-based single-journal submission sample rather than a broader web or publishing estimate.",
+              "publicationDate": "2026-11-22"
+            },
+            {
+              "year": 2025,
               "value": 34.0,
               "rawValue": "34%",
               "series": "Deezer / new music uploads",
               "source": "https://newsroom-deezer.com/2025/11/deezer-ipsos-survey-97-of-people-cant-tell-the-difference-between-fully-ai-generated-and-human-made-music-clear-desire-for-transparency-and-fairness-for-artists/",
               "notes": "Deezer reported that 34% of all daily music deliveries to its platform in late 2025 were fully AI-generated tracks. It said its in-house AI-music detection system was identifying roughly 50,000 fully AI-generated uploads per day by the November 2025 update. This is a direct platform-level prevalence estimate, but it is narrowly about one music-streaming service and fully synthetic tracks rather than AI-assisted content more broadly.",
               "publicationDate": "2025-11-12"
+            },
+            {
+              "year": 2025,
+              "value": 62.5,
+              "rawValue": "62.5%",
+              "series": "Evolution of Artificial Intelligence Adoption in American Journal of Sports Medicine Abstracts",
+              "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13554643/",
+              "notes": "The paper found that 62.5% of 2025 American Journal of Sports Medicine abstracts exceeded its primary AI-positive threshold. It analyzed 1,885 abstracts from selected years and labeled abstracts AI-positive when their detector score cleared a 3% threshold calibrated on a 2000 baseline. The estimate is narrow to one journal’s abstracts and has a high-baseline detector caveat because even 2020 abstracts scored 34.5% AI-positive under the same rule.",
+              "publicationDate": "2026-09-08"
             },
             {
               "year": 2025,
@@ -1586,6 +1604,15 @@
             },
             {
               "year": 2026,
+              "value": 0.98,
+              "rawValue": "0.98%",
+              "series": "AI-Generated Instagram Posts: A Comparison of Reach",
+              "source": "https://www.fanpagekarma.com/insights/ai-generated-instagram-posts-study/",
+              "notes": "Fanpage Karma found that 0.98% of 1,122,309 Instagram posts published from October 19 to November 15, 2026 carried an AI label. It measured only posts that explicitly displayed Instagram’s AI-generated label in a large platform crawl. This is a lower bound on AI-made content because unlabeled AI-assisted or mislabeled posts are excluded by design.",
+              "publicationDate": "2026-12-03"
+            },
+            {
+              "year": 2026,
               "value": 23.0,
               "rawValue": "23%",
               "series": "AntiSlop / category-balanced web pages",
@@ -1940,13 +1967,13 @@
             },
             {
               "year": 2025,
-              "value": 30.0022,
-              "estimateCount": 54
+              "value": 30.4932,
+              "estimateCount": 56
             },
             {
               "year": 2026,
-              "value": 37.5518,
-              "estimateCount": 38
+              "value": 36.6141,
+              "estimateCount": 39
             }
           ]
         }
@@ -1956,11 +1983,11 @@
       "refresh": {
         "status": "current",
         "latestObservedMonth": null,
-        "nextAttemptAt": "2026-12-07T09:30:00Z",
+        "nextAttemptAt": "2026-12-14T09:30:00Z",
         "attemptKind": "scheduled",
         "consecutiveFailures": 0,
-        "lastAttemptAt": "2026-11-30T22:48:31Z",
-        "lastSuccessfulFetchAt": "2026-11-30T22:48:31Z"
+        "lastAttemptAt": "2026-12-07T23:08:13Z",
+        "lastSuccessfulFetchAt": "2026-12-07T23:08:13Z"
       }
     },
     {

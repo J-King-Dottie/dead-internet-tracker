@@ -1,6 +1,6 @@
 window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
     "question": "How much of the content on the internet is AI generated?",
-    "lastRefreshed": "2026-11-30",
+    "lastRefreshed": "2026-12-07",
     "rows": [
         {
             "series": "AI-Assisted Writing Across Medical Journals",
@@ -979,12 +979,28 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "publication_date": "2026-10-26"
         },
         {
+            "series": "Artificial Intelligence-Generated Content in Manuscripts Submitted to Annals of Neurology",
+            "year": 2025,
+            "value": "25%",
+            "source": "https://pubmed.ncbi.nlm.nih.gov/43069559/",
+            "notes": "The study found that 25% of Annals of Neurology manuscripts submitted after ChatGPT’s release in 2025 used AI in writing. It screened 300 post-ChatGPT submissions from June 23 to October 31, 2025 with multiple AI detectors and treated 2022 submissions as a pre-ChatGPT control. It is a detector-based single-journal submission sample rather than a broader web or publishing estimate.",
+            "publication_date": "2026-11-22"
+        },
+        {
             "series": "Deezer / new music uploads",
             "year": 2025,
             "value": "34%",
             "source": "https://newsroom-deezer.com/2025/11/deezer-ipsos-survey-97-of-people-cant-tell-the-difference-between-fully-ai-generated-and-human-made-music-clear-desire-for-transparency-and-fairness-for-artists/",
             "notes": "Deezer reported that 34% of all daily music deliveries to its platform in late 2025 were fully AI-generated tracks. It said its in-house AI-music detection system was identifying roughly 50,000 fully AI-generated uploads per day by the November 2025 update. This is a direct platform-level prevalence estimate, but it is narrowly about one music-streaming service and fully synthetic tracks rather than AI-assisted content more broadly.",
             "publication_date": "2025-11-12"
+        },
+        {
+            "series": "Evolution of Artificial Intelligence Adoption in American Journal of Sports Medicine Abstracts",
+            "year": 2025,
+            "value": "62.5%",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13554643/",
+            "notes": "The paper found that 62.5% of 2025 American Journal of Sports Medicine abstracts exceeded its primary AI-positive threshold. It analyzed 1,885 abstracts from selected years and labeled abstracts AI-positive when their detector score cleared a 3% threshold calibrated on a 2000 baseline. The estimate is narrow to one journal’s abstracts and has a high-baseline detector caveat because even 2020 abstracts scored 34.5% AI-positive under the same rule.",
+            "publication_date": "2026-09-08"
         },
         {
             "series": "First Page Sage / social media content by platform median",
@@ -1385,6 +1401,14 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "source": "https://www.medrxiv.org/content/10.64898/2026.10.24.26366055v1",
             "notes": "The preprint estimates that 66.7% of sampled abstracts across 12 general medical journals showed signs of AI-generated text in 2026 through August 8. It scored 15,268 abstracts with GPTZero using journal-specific thresholds calibrated to a 1% false-positive rate in 2020-2021 and then publication-volume weighted the journals. It covers abstracts rather than full papers and relies on detector thresholds that may not generalize cleanly across journals.",
             "publication_date": "2026-10-26"
+        },
+        {
+            "series": "AI-Generated Instagram Posts: A Comparison of Reach",
+            "year": 2026,
+            "value": "0.98%",
+            "source": "https://www.fanpagekarma.com/insights/ai-generated-instagram-posts-study/",
+            "notes": "Fanpage Karma found that 0.98% of 1,122,309 Instagram posts published from October 19 to November 15, 2026 carried an AI label. It measured only posts that explicitly displayed Instagram’s AI-generated label in a large platform crawl. This is a lower bound on AI-made content because unlabeled AI-assisted or mislabeled posts are excluded by design.",
+            "publication_date": "2026-12-03"
         },
         {
             "series": "AntiSlop / category-balanced web pages",

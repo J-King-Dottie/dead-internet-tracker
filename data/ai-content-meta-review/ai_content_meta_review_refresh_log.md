@@ -840,3 +840,22 @@ For the actual sweep standard and what context to store per estimate, use:
   - Originality / Threads posts (2025)
   - Originality / Threads posts (2026)
   - Tidal / new music uploads (2026)
+
+
+## 2026-12-07 - Automated Weekly Recent-Source Sweep
+
+- scope: recent priority plus `2026` missed-source search; older publication dates allowed when discovered
+- query iterations reported: 10
+- lanes searched:
+  - academic/preprint
+  - peer-reviewed medical publishing
+  - social-platform/blog-analyst
+  - industry/platform reports
+  - broad web prevalence
+  - reviews/e-commerce
+  - video/music/games
+  - secondary media discovery for inaccessible primaries
+- added:
+  - Artificial Intelligence-Generated Content in Manuscripts Submitted to Annals of Neurology (2025)
+  - Evolution of Artificial Intelligence Adoption in American Journal of Sports Medicine Abstracts (2025)
+  - AI-Generated Instagram Posts: A Comparison of Reach (2026)
