@@ -27,12 +27,13 @@
     "lastSuccessfulFetchAt": "2026-12-11T03:26:23Z"
   },
   "ai-content-meta-review": {
-    "status": "current",
+    "status": "error",
     "latestObservedMonth": null,
-    "nextAttemptAt": "2026-12-14T09:30:00Z",
-    "attemptKind": "scheduled",
-    "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-07T23:08:13Z",
-    "lastSuccessfulFetchAt": "2026-12-07T23:08:13Z"
+    "nextAttemptAt": "2026-12-17T10:15:00Z",
+    "attemptKind": "catch-up",
+    "consecutiveFailures": 1,
+    "lastAttemptAt": "2026-12-15T06:54:34Z",
+    "lastSuccessfulFetchAt": "2026-12-07T23:08:13Z",
+    "lastError": "CalledProcessError"
   }
 }
