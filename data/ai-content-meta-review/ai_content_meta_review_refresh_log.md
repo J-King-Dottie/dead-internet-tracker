@@ -859,3 +859,37 @@ For the actual sweep standard and what context to store per estimate, use:
   - Artificial Intelligence-Generated Content in Manuscripts Submitted to Annals of Neurology (2025)
   - Evolution of Artificial Intelligence Adoption in American Journal of Sports Medicine Abstracts (2025)
   - AI-Generated Instagram Posts: A Comparison of Reach (2026)
+
+
+## 2026-12-17 - Automated Weekly Recent-Source Sweep
+
+- scope: recent priority plus `2026` missed-source search; older publication dates allowed when discovered
+- query iterations reported: 10
+- lanes searched:
+  - academic / peer-reviewed literature
+  - preprints and working papers
+  - industry and platform studies
+  - institutional and nonprofit reports
+  - media and analyst discovery for secondary routing
+  - social-platform prevalence studies
+  - news and publishing corpora
+  - academic-writing corpora
+  - gaming / marketplace listings
+  - software / code / bug-report corpora
+- added:
+  - LLM-assisted writing and citation advantage: evidence from scientific publications before and after ChatGPT release (2020)
+  - LLM-assisted writing and citation advantage: evidence from scientific publications before and after ChatGPT release (2021)
+  - LLM-assisted writing and citation advantage: evidence from scientific publications before and after ChatGPT release (2022)
+  - How heavily are PhD students offloading their scientific writing to AI? Evidence from US STEM PhD dissertations (2020)
+  - How heavily are PhD students offloading their scientific writing to AI? Evidence from US STEM PhD dissertations (2021)
+  - How heavily are PhD students offloading their scientific writing to AI? Evidence from US STEM PhD dissertations (2022)
+  - How heavily are PhD students offloading their scientific writing to AI? Evidence from US STEM PhD dissertations (2023)
+  - How heavily are PhD students offloading their scientific writing to AI? Evidence from US STEM PhD dissertations (2024)
+  - How heavily are PhD students offloading their scientific writing to AI? Evidence from US STEM PhD dissertations (2025)
+  - How heavily are PhD students offloading their scientific writing to AI? Evidence from US STEM PhD dissertations (2026)
+  - Who wrote this? Evaluating the reliability of AI detection tools in higher education (2025)
+  - Game Slop: 68% of Games on Steam, in Oct. 2026, Had Likely AI Descriptions (2026)
+  - Likely AI Writing Found In 19 of 21 Australian News Grant Recipients (2026)
+  - Bug Slop: Probable AI Bug Reports Are Overwhelming Security Teams (2024)
+  - Bug Slop: Probable AI Bug Reports Are Overwhelming Security Teams (2025)
+  - Bug Slop: Probable AI Bug Reports Are Overwhelming Security Teams (2026)

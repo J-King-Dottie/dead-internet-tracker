@@ -1,6 +1,6 @@
 window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
     "question": "How much of the content on the internet is AI generated?",
-    "lastRefreshed": "2026-12-07",
+    "lastRefreshed": "2026-12-17",
     "rows": [
         {
             "series": "AI-Assisted Writing Across Medical Journals",
@@ -17,6 +17,22 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "source": "https://docs.google.com/spreadsheets/d/1WamFyVahPDtAPFtvly30BG2QjyA-L1KYkO2UEYGKKcg/edit?gid=0",
             "notes": "Graphite estimated that 2.48% of newly published English web articles in 2020 were AI-generated. It filtered Common Crawl pages by article markup, English language, and publish date, then classified them with Surfer's AI detector using a greater-than-50% threshold. This is one of the closest direct measures in the table, but it only covers newly published English articles and depends on detector performance.",
             "publication_date": "2024-05-07"
+        },
+        {
+            "series": "How heavily are PhD students offloading their scientific writing to AI? Evidence from US STEM PhD dissertations",
+            "year": 2020,
+            "value": "0.0%",
+            "source": "https://www.dpgross.com/in-progress/PHDAI_20261020.pdf",
+            "notes": "The paper estimates that 0.0% of US STEM PhD dissertations filed in 2020 contained AI writing. It uses Pangram to classify dissertation abstracts in a near-census of US STEM PhD graduates from 2019 to 2026. The measure is abstract-based and the paper treats pre-2023 near-zero values as a validation check rather than evidence of meaningful AI use.",
+            "publication_date": "2026-10-20"
+        },
+        {
+            "series": "LLM-assisted writing and citation advantage: evidence from scientific publications before and after ChatGPT release",
+            "year": 2020,
+            "value": "0.8%",
+            "source": "https://link.springer.com/article/10.1007/s11192-026-05805-9",
+            "notes": "The study estimates that 0.8% of DOI-linked arXiv papers published in 2020 were LLM-assisted. It applies a paper-level classifier to a multidisciplinary arXiv-linked corpus of 234,073 papers published from 2019 to 2025. The corpus is arXiv-linked rather than all scholarly publishing, and the authors note some early-year positives may reflect false positives.",
+            "publication_date": "2026-09-17"
         },
         {
             "series": "Miller et al. / biomedical publishing",
@@ -105,6 +121,22 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "source": "https://docs.google.com/spreadsheets/d/1WamFyVahPDtAPFtvly30BG2QjyA-L1KYkO2UEYGKKcg/edit?gid=0",
             "notes": "Graphite estimated that 3.06% of newly published English web articles in 2021 were AI-generated. It filtered Common Crawl pages by article markup, English language, and publish date, then classified them with Surfer's AI detector using a greater-than-50% threshold. This is one of the closest direct measures in the table, but it only covers newly published English articles and depends on detector performance.",
             "publication_date": "2024-05-07"
+        },
+        {
+            "series": "How heavily are PhD students offloading their scientific writing to AI? Evidence from US STEM PhD dissertations",
+            "year": 2021,
+            "value": "0.0%",
+            "source": "https://www.dpgross.com/in-progress/PHDAI_20261020.pdf",
+            "notes": "The paper estimates that 0.0% of US STEM PhD dissertations filed in 2021 contained AI writing. It uses Pangram to classify dissertation abstracts in a near-census of US STEM PhD graduates from 2019 to 2026. The measure is abstract-based and the paper treats pre-2023 near-zero values as a validation check rather than evidence of meaningful AI use.",
+            "publication_date": "2026-10-20"
+        },
+        {
+            "series": "LLM-assisted writing and citation advantage: evidence from scientific publications before and after ChatGPT release",
+            "year": 2021,
+            "value": "1.0%",
+            "source": "https://link.springer.com/article/10.1007/s11192-026-05805-9",
+            "notes": "The study estimates that 1.0% of DOI-linked arXiv papers published in 2021 were LLM-assisted. It applies a paper-level classifier to a multidisciplinary arXiv-linked corpus of 234,073 papers published from 2019 to 2025. The corpus is arXiv-linked rather than all scholarly publishing, and the authors note some early-year positives may reflect false positives.",
+            "publication_date": "2026-09-17"
         },
         {
             "series": "Originality / Amazon health books",
@@ -203,12 +235,28 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "publication_date": "2024-05-07"
         },
         {
+            "series": "How heavily are PhD students offloading their scientific writing to AI? Evidence from US STEM PhD dissertations",
+            "year": 2022,
+            "value": "0.0%",
+            "source": "https://www.dpgross.com/in-progress/PHDAI_20261020.pdf",
+            "notes": "The paper estimates that 0.0% of US STEM PhD dissertations filed in 2022 contained AI writing. It uses Pangram to classify dissertation abstracts in a near-census of US STEM PhD graduates from 2019 to 2026. The measure is abstract-based and the paper treats pre-2023 near-zero values as a validation check rather than evidence of meaningful AI use.",
+            "publication_date": "2026-10-20"
+        },
+        {
             "series": "JAMA Network Open medical literature",
             "year": 2022,
             "value": "0.0%",
             "source": "https://arxiv.org/abs/2603.19316",
             "notes": "The January 2022 baseline put significant AI-generated text at 0.0% of JAMA Network Open articles. The study uses Originality.AI on a monthly series covering original investigations, research letters, and invited commentaries from January 2022 through March 2025. This is a narrow but still direct content-share estimate for one medical publishing venue.",
             "publication_date": "2026-03-15"
+        },
+        {
+            "series": "LLM-assisted writing and citation advantage: evidence from scientific publications before and after ChatGPT release",
+            "year": 2022,
+            "value": "1.0%",
+            "source": "https://link.springer.com/article/10.1007/s11192-026-05805-9",
+            "notes": "The study estimates that 1.0% of DOI-linked arXiv papers published in 2022 were LLM-assisted. It applies a paper-level classifier to a multidisciplinary arXiv-linked corpus of 234,073 papers published from 2019 to 2025. The corpus is arXiv-linked rather than all scholarly publishing, and the authors note some early-year positives may reflect false positives.",
+            "publication_date": "2026-09-17"
         },
         {
             "series": "Originality / Amazon health books",
@@ -345,6 +393,14 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "source": "https://arxiv.org/abs/2403.16887",
             "notes": "Gray estimated that slightly over 1.0% of 2023 scholarly articles were LLM-assisted, or at least 60,000 papers. The study inferred prevalence from disproportionate increases in marker words associated with LLM output across the scholarly literature. It is a lower-bound heuristic estimate rather than a direct detector-based count.",
             "publication_date": "2024-03-25"
+        },
+        {
+            "series": "How heavily are PhD students offloading their scientific writing to AI? Evidence from US STEM PhD dissertations",
+            "year": 2023,
+            "value": "2.0%",
+            "source": "https://www.dpgross.com/in-progress/PHDAI_20261020.pdf",
+            "notes": "The paper estimates that 2.0% of US STEM PhD dissertations filed in 2023 contained AI writing. It uses Pangram to classify dissertation abstracts in a near-census of US STEM PhD graduates from 2019 to 2026. The measure is abstract-based and the paper notes PhD research appears to lag journal publishing in adoption.",
+            "publication_date": "2026-10-20"
         },
         {
             "series": "LigoSocial / LinkedIn longer posts",
@@ -579,6 +635,14 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "publication_date": "2024-11-05"
         },
         {
+            "series": "Bug Slop: Probable AI Bug Reports Are Overwhelming Security Teams",
+            "year": 2024,
+            "value": "7.0%",
+            "source": "https://originality.ai/blog/bug-slop-study",
+            "notes": "The study reports that 7.0% of curl security reports submitted in 2024 were identified by curl developers as likely AI slop. It compiles publicly available curl statistics and uses curl’s own report classifications rather than detector scores for this prevalence figure. The measure is a niche software-security corpus and depends on curl’s internal labeling practice.",
+            "publication_date": "2026-12-17"
+        },
+        {
             "series": "Chinese master?s theses",
             "year": 2024,
             "value": "5%",
@@ -617,6 +681,14 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "source": "https://docs.google.com/spreadsheets/d/1WamFyVahPDtAPFtvly30BG2QjyA-L1KYkO2UEYGKKcg/edit?gid=0",
             "notes": "Graphite estimated that 45.92% of newly published English web articles in 2024 were AI-generated. It filtered Common Crawl pages by article markup, English language, and publish date, then classified them with Surfer's AI detector using a greater-than-50% threshold. This is one of the closest direct measures in the table, but it only covers newly published English articles and depends on detector performance.",
             "publication_date": "2024-05-07"
+        },
+        {
+            "series": "How heavily are PhD students offloading their scientific writing to AI? Evidence from US STEM PhD dissertations",
+            "year": 2024,
+            "value": "5.5%",
+            "source": "https://www.dpgross.com/in-progress/PHDAI_20261020.pdf",
+            "notes": "The paper estimates that 5.5% of US STEM PhD dissertations filed in 2024 contained AI writing. It uses Pangram to classify dissertation abstracts in a near-census of US STEM PhD graduates from 2019 to 2026. The measure is abstract-based and likely understates full-text use, which the authors project would be somewhat higher.",
+            "publication_date": "2026-10-20"
         },
         {
             "series": "How Much Is an AI Token Worth? Scaling Laws for Wild AI-Generated Web Text",
@@ -987,6 +1059,14 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "publication_date": "2026-11-22"
         },
         {
+            "series": "Bug Slop: Probable AI Bug Reports Are Overwhelming Security Teams",
+            "year": 2025,
+            "value": "20.4%",
+            "source": "https://originality.ai/blog/bug-slop-study",
+            "notes": "The study reports that 20.4% of curl security reports submitted in 2025 were identified by curl developers as likely AI slop. It compiles publicly available curl statistics and uses curl’s own report classifications rather than detector scores for this prevalence figure. The measure is a niche software-security corpus and depends on curl’s internal labeling practice.",
+            "publication_date": "2026-12-17"
+        },
+        {
             "series": "Deezer / new music uploads",
             "year": 2025,
             "value": "34%",
@@ -1033,6 +1113,14 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "source": "Most biomedical publications show signs of LLM-assisted writing",
             "notes": "The paper estimates that 89% of open-access biomedical papers in PubMed Central showed signs of LLM-assisted writing by the end of 2025. It uses a validated excess-vocabulary method on full texts to infer LLM usage without relying on a commercial detector. This is a biomedical full-text corpus rather than all scholarly publishing, and the estimate captures signs of assistance rather than fully AI-written papers.",
             "publication_date": "2026-08-11"
+        },
+        {
+            "series": "How heavily are PhD students offloading their scientific writing to AI? Evidence from US STEM PhD dissertations",
+            "year": 2025,
+            "value": "19.0%",
+            "source": "https://www.dpgross.com/in-progress/PHDAI_20261020.pdf",
+            "notes": "The paper estimates that 19.0% of US STEM PhD dissertations filed in 2025 contained AI writing. It uses Pangram to classify dissertation abstracts in a near-census of US STEM PhD graduates from 2019 to 2026. The measure is abstract-based and the annual chart rounds the percentage from nearby text.",
+            "publication_date": "2026-10-20"
         },
         {
             "series": "How Much Is an AI Token Worth? Scaling Laws for Wild AI-Generated Web Text",
@@ -1379,6 +1467,14 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "publication_date": "2025-07-13"
         },
         {
+            "series": "Who wrote this? Evaluating the reliability of AI detection tools in higher education",
+            "year": 2025,
+            "value": "45.5%",
+            "source": "https://link.springer.com/article/10.1007/s40979-026-00226-w",
+            "notes": "The paper reports that 45.5% of 1,163 master’s theses from one faculty in 2024-2025 were flagged as containing AI-generated content. It used Pangram after a controlled detector evaluation and then scanned all theses submitted in that faculty during the academic year. The estimate comes from one faculty and the authors stress that detector flags in the real-world corpus are not confirmed ground truth.",
+            "publication_date": "2026-06-27"
+        },
+        {
             "series": "Yelp / contributed reviews",
             "year": 2025,
             "value": "2.3%",
@@ -1427,6 +1523,14 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "notes": "Apple Music's VP Oliver Schusser said more than a third of tracks delivered to the platform today are 100% AI. This row uses 33.3% as a conservative floor for that 2026 upload-intake claim, based on trade-press reporting of a Billboard interview rather than a public audited dataset. It is a platform-specific music-upload signal, and it does not mean one-third of listening or the whole Apple Music catalog is AI."
         },
         {
+            "series": "Bug Slop: Probable AI Bug Reports Are Overwhelming Security Teams",
+            "year": 2026,
+            "value": "2.4%",
+            "source": "https://originality.ai/blog/bug-slop-study",
+            "notes": "The study reports that 2.4% of partial-2026 curl security reports were identified by curl developers as likely AI slop. It compiles publicly available curl statistics and uses curl’s own report classifications rather than detector scores for this prevalence figure. The 2026 figure is partial-year and the exact cutoff date was not specified.",
+            "publication_date": "2026-12-17"
+        },
+        {
             "series": "Chakrabarty et al. / Amazon self-published genre-fiction ebooks",
             "year": 2026,
             "value": "20.0%",
@@ -1449,6 +1553,14 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "source": "https://firstpagesage.com/seo-blog/ai-content-creation-statistics-report/",
             "notes": "First Page Sage estimated that 38% of sampled Facebook public posts in 2026 were at least partially AI-generated. The report says it sampled roughly 1.2 million public social posts in January-June 2026 and classified content where a model wrote the first draft or a substantial share of the wording. The writeup is an in-house analyst report with limited technical detail and cross-platform normalization, so it should be treated as a narrow platform estimate.",
             "publication_date": "2026-08-05"
+        },
+        {
+            "series": "Game Slop: 68% of Games on Steam, in Oct. 2026, Had Likely AI Descriptions",
+            "year": 2026,
+            "value": "68.0%",
+            "source": "https://originality.ai/blog/game-slop-study",
+            "notes": "The study finds that 68.0% of eligible English-language Steam game descriptions for October 2026 releases were likely AI-written. It scanned 3,485 descriptions of at least 100 words with Originality.ai 5.0 and compared them with prior months and years. It measures current store-page copy rather than historical snapshots, so some older descriptions may have been edited after release.",
+            "publication_date": "2026-11-30"
         },
         {
             "series": "Graphite / ChatGPT cited reference URLs",
@@ -1475,6 +1587,14 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "publication_date": "2026-04-16"
         },
         {
+            "series": "How heavily are PhD students offloading their scientific writing to AI? Evidence from US STEM PhD dissertations",
+            "year": 2026,
+            "value": "29.5%",
+            "source": "https://www.dpgross.com/in-progress/PHDAI_20261020.pdf",
+            "notes": "The paper estimates that 29.5% of US STEM PhD dissertations filed in 2026 contained AI writing. It uses Pangram to classify dissertation abstracts in a near-census of US STEM PhD graduates from 2019 to 2026. The 2026 sample only includes dissertations filed through May 2026, so it is a partial-year estimate.",
+            "publication_date": "2026-10-20"
+        },
+        {
             "series": "How Much Is an AI Token Worth? Scaling Laws for Wild AI-Generated Web Text",
             "year": 2026,
             "value": "27.5%",
@@ -1497,6 +1617,14 @@ window.__AI_CONTENT_META_REVIEW_SNAPSHOT__ = {
             "source": "https://ligosocial.com/research/ai-linkedin-posts",
             "notes": "LigoSocial found a 38.0% study-year median share of longer LinkedIn posts in its tracked author sample that read as AI in 2026. The report scored 106,964 posts of 300+ characters with a calibrated AI judge and we use the study-year median of the reported 2026 half-year values of 45% and 31%. The 2026 estimate is especially tentative because the second half-year value only reflects posts through September 2026 and the sample is not all of LinkedIn.",
             "publication_date": "2026-09-25"
+        },
+        {
+            "series": "Likely AI Writing Found In 19 of 21 Australian News Grant Recipients",
+            "year": 2026,
+            "value": "39.6%",
+            "source": "https://originality.ai/blog/ai-writing-australian-news-grants",
+            "notes": "The study finds that 39.6% of sampled November 2026 articles from 21 Australian grant-recipient news organizations were likely AI-written. It took up to 20 public English-language articles per recipient, screened out ineligible items, and classified 351 articles with Originality.ai Standard 5.0. The corpus is small and highly specific to one grant-recipient set rather than Australian news broadly.",
+            "publication_date": "2026-12-11"
         },
         {
             "series": "More than half of recent astronomy papers are written with language-model assistance",
